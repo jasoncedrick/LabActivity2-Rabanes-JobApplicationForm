@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education and Skills | Job Application</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="site-title">Job Application Form</p>
+    <p class="site-subtitle">Complete all four steps to submit your application.</p>
+  </header>
+
+  <nav class="application-nav" aria-label="Application steps">
+    <ol>
+      <li><a href="personal-information.html">Personal Information</a></li>
+      <li><a href="position.html">Position</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education-skills.html" aria-current="page">Education and Skills</a></li>
+    </ol>
+  </nav>
+
+  <main class="page-content" id="main-content">
+    <h1>Education and Skills</h1>
+    <p class="required-note">Fields marked with an asterisk (*) are required.</p>
+
+    <form class="application-form" action="#" method="post" enctype="multipart/form-data">
+      <fieldset class="form-section">
+        <legend>Highest educational attainment</legend>
+
+        <p class="form-group">
+          <label for="education-level">Education level *</label><br>
+          <select id="education-level" name="educationLevel" required>
+            <option value="">Select your highest level</option>
+            <option value="high-school">High school</option>
+            <option value="vocational">Vocational or technical program</option>
+            <option value="associate">Associate degree</option>
+            <option value="bachelor">Bachelor's degree</option>
+            <option value="master">Master's degree</option>
+            <option value="doctorate">Doctorate</option>
+          </select>
+        </p>
+
+        <p class="form-group">
+          <label for="school-name">School or university *</label><br>
+          <input type="text" id="school-name" name="schoolName" required>
+        </p>
+
+        <p class="form-group">
+          <label for="program">Degree or program *</label><br>
+          <input type="text" id="program" name="program" required>
+        </p>
+
+        <p class="form-group">
+          <label for="graduation-year">Graduation year or expected graduation year *</label><br>
+          <input
+            type="number"
+            id="graduation-year"
+            name="graduationYear"
+            min="1950"
+            max="2100"
+            required>
+        </p>
+      </fieldset>
+
+      <fieldset class="form-section choice-group">
+        <legend>Skills</legend>
+        <p>Select all skills that apply.</p>
+
+        <p class="choice-item">
+          <input type="checkbox" id="html" name="skills" value="html">
+          <label class="inline-label" for="html">HTML</label>
+        </p>
+
+        <p class="choice-item">
+          <input type="checkbox" id="css" name="skills" value="css">
+          <label class="inline-label" for="css">CSS</label>
+        </p>
+
+        <p class="choice-item">
+          <input type="checkbox" id="javascript" name="skills" value="javascript">
+          <label class="inline-label" for="javascript">JavaScript</label>
+        </p>
+
+        <p class="choice-item">
+          <input type="checkbox" id="communication" name="skills" value="communication">
+          <label class="inline-label" for="communication">Communication</label>
+        </p>
+
+        <p class="choice-item">
+          <input type="checkbox" id="problem-solving" name="skills" value="problem-solving">
+          <label class="inline-label" for="problem-solving">Problem-solving</label>
+        </p>
+
+        <p class="form-group">
+          <label for="other-skills">Other relevant skills *</label><br>
+          <textarea
+            id="other-skills"
+            name="otherSkills"
+            rows="6"
+            minlength="20"
+            maxlength="1000"
+            required></textarea>
+        </p>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend>Supporting documents and declaration</legend>
+
+        <p class="form-group">
+          <label for="certificate">Certificate or transcript</label><br>
+          <input
+            type="file"
+            id="certificate"
+            name="certificate"
+            accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png">
+        </p>
+
+        <p class="choice-item">
+          <input
+            type="checkbox"
+            id="declaration"
+            name="declaration"
+            value="accepted"
+            required>
+          <label class="inline-label" for="declaration">I certify that the information provided is accurate and complete. *</label>
+        </p>
+      </fieldset>
+      <div class="form-actions">
+        <a class="back-link" href="experience.html">Back to Experience</a>
+        <button class="submit-button" type="submit">Submit Application</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>Lab Activity 2: Styled Job Application Form</p>
+  </footer>
+</body>
+</html>

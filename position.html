@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Position | Job Application</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="site-title">Job Application Form</p>
+    <p class="site-subtitle">Complete all four steps to submit your application.</p>
+  </header>
+
+  <nav class="application-nav" aria-label="Application steps">
+    <ol>
+      <li><a href="personal-information.html">Personal Information</a></li>
+      <li><a href="position.html" aria-current="page">Position</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education-skills.html">Education and Skills</a></li>
+    </ol>
+  </nav>
+
+  <main class="page-content" id="main-content">
+    <h1>Position Information</h1>
+    <p class="required-note">Fields marked with an asterisk (*) are required.</p>
+
+    <form class="application-form" action="experience.html" method="get">
+      <fieldset class="form-section">
+        <legend>Job preference</legend>
+
+        <p class="form-group">
+          <label for="position-applied">Position applied for *</label><br>
+          <select id="position-applied" name="positionApplied" required>
+            <option value="">Select a position</option>
+            <option value="frontend-developer">Frontend Developer</option>
+            <option value="backend-developer">Backend Developer</option>
+            <option value="ui-ux-designer">UI/UX Designer</option>
+            <option value="video-editor">Video Editor</option>
+            <option value="qa-tester">Quality Assurance Tester</option>
+          </select>
+        </p>
+
+        <p class="form-group">
+          <label for="employment-type">Preferred employment type *</label><br>
+          <select id="employment-type" name="employmentType" required>
+            <option value="">Select an employment type</option>
+            <option value="full-time">Full-time</option>
+            <option value="part-time">Part-time</option>
+            <option value="contract">Contract</option>
+            <option value="internship">Internship</option>
+          </select>
+        </p>
+
+        <fieldset class="form-section choice-group">
+          <legend>Preferred work arrangement *</legend>
+
+          <p class="choice-item">
+            <input type="radio" id="onsite" name="workArrangement" value="onsite" required>
+            <label class="inline-label" for="onsite">On-site</label>
+          </p>
+
+          <p class="choice-item">
+            <input type="radio" id="hybrid" name="workArrangement" value="hybrid">
+            <label class="inline-label" for="hybrid">Hybrid</label>
+          </p>
+
+          <p class="choice-item">
+            <input type="radio" id="remote" name="workArrangement" value="remote">
+            <label class="inline-label" for="remote">Remote</label>
+          </p>
+        </fieldset>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend>Availability and compensation</legend>
+
+        <p class="form-group">
+          <label for="start-date">Earliest available start date *</label><br>
+          <input type="date" id="start-date" name="startDate" required>
+        </p>
+
+        <p class="help-text" id="salary-help">Enter your expected monthly salary in Philippine pesos.</p>
+        <p class="form-group">
+          <label for="expected-salary">Expected monthly salary *</label><br>
+          <input
+            type="number"
+            id="expected-salary"
+            name="expectedSalary"
+            min="10000"
+            step="1000"
+            aria-describedby="salary-help"
+            required>
+        </p>
+
+        <p class="form-group">
+          <label for="job-source">How did you learn about this opening? *</label><br>
+          <select id="job-source" name="jobSource" required>
+            <option value="">Select one</option>
+            <option value="company-website">Company website</option>
+            <option value="job-board">Online job board</option>
+            <option value="social-media">Social media</option>
+            <option value="employee-referral">Employee referral</option>
+            <option value="school">School or university</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+      </fieldset>
+      <div class="form-actions">
+        <a class="back-link" href="personal-information.html">Back to Personal Information</a>
+        <button class="submit-button" type="submit">Continue to Experience</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>Lab Activity 2: Styled Job Application Form</p>
+  </footer>
+</body>
+</html>

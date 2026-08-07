@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Information | Job Application</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="site-title">Job Application Form</p>
+    <p class="site-subtitle">Complete all four steps to submit your application.</p>
+  </header>
+
+  <nav class="application-nav" aria-label="Application steps">
+    <ol>
+      <li><a href="personal-information.html" aria-current="page">Personal Information</a></li>
+      <li><a href="position.html">Position</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education-skills.html">Education and Skills</a></li>
+    </ol>
+  </nav>
+
+  <main class="page-content" id="main-content">
+    <h1>Personal Information</h1>
+    <p class="required-note">Fields marked with an asterisk (*) are required.</p>
+
+    <form class="application-form" action="position.html" method="get">
+      <fieldset class="form-section">
+        <legend>Applicant name</legend>
+
+        <p class="form-group">
+          <label for="first-name">First name *</label><br>
+          <input
+            type="text"
+            id="first-name"
+            name="firstName"
+            autocomplete="given-name"
+            required>
+        </p>
+
+        <p class="form-group">
+          <label for="middle-name">Middle name</label><br>
+          <input
+            type="text"
+            id="middle-name"
+            name="middleName"
+            autocomplete="additional-name">
+        </p>
+
+        <p class="form-group">
+          <label for="last-name">Last name *</label><br>
+          <input
+            type="text"
+            id="last-name"
+            name="lastName"
+            autocomplete="family-name"
+            required>
+        </p>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend>Contact details</legend>
+
+        <p class="form-group">
+          <label for="email">Email address *</label><br>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required>
+        </p>
+
+        <p class="help-text" id="phone-help">Use a Philippine mobile number, such as 09171234567 or +639171234567.</p>
+        <p class="form-group">
+          <label for="phone">Mobile number *</label><br>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            autocomplete="tel"
+            pattern="(?:\+63|0)9\d{9}"
+            aria-describedby="phone-help"
+            required>
+        </p>
+
+        <p class="form-group">
+          <label for="birth-date">Date of birth *</label><br>
+          <input
+            type="date"
+            id="birth-date"
+            name="birthDate"
+            autocomplete="bday"
+            required>
+        </p>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend>Home address</legend>
+
+        <p class="form-group">
+          <label for="street-address">Street address *</label><br>
+          <input
+            type="text"
+            id="street-address"
+            name="streetAddress"
+            autocomplete="street-address"
+            required>
+        </p>
+
+        <p class="form-group">
+          <label for="city">City or municipality *</label><br>
+          <input
+            type="text"
+            id="city"
+            name="city"
+            autocomplete="address-level2"
+            required>
+        </p>
+
+        <p class="form-group">
+          <label for="province">Province *</label><br>
+          <input
+            type="text"
+            id="province"
+            name="province"
+            autocomplete="address-level1"
+            required>
+        </p>
+
+        <p class="help-text" id="postal-help">Enter a four-digit Philippine postal code.</p>
+        <p class="form-group">
+          <label for="postal-code">Postal code *</label><br>
+          <input
+            type="text"
+            id="postal-code"
+            name="postalCode"
+            autocomplete="postal-code"
+            inputmode="numeric"
+            pattern="\d{4}"
+            aria-describedby="postal-help"
+            required>
+        </p>
+      </fieldset>
+      <div class="form-actions">
+        <span></span>
+        <button class="submit-button" type="submit">Continue to Position</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>Lab Activity 2: Styled Job Application Form</p>
+  </footer>
+</body>
+</html>
